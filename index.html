@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Allan Miclin - Team Allan</title>
+<style>
+body{font-family:Arial;text-align:center;padding:20px;background:#f4f6f8;margin:0}
+.card{background:#fff;max-width:400px;margin:0 auto;padding:25px;border-radius:15px;box-shadow:0 4px 15px rgba(0,0,0,0.1)}
+img{width:180px;height:180px;border-radius:50%;border:4px solid #1565c0;object-fit:cover}
+h1{color:#111;margin:10px 0 5px}
+p{color:#666;line-height:1.5}
+.badge{background:#1565c0;color:#fff;padding:5px 15px;border-radius:20px;font-size:13px;font-weight:bold}
+button{background:#25D366;color:#fff;border:none;padding:15px;width:100%;border-radius:30px;font-size:18px;font-weight:bold;margin-top:10px}
+button.blue{background:#1565c0}
+</style>
+</head>
+<body>
+<div class="card">
+<img src="allan.jpg">
+<h1>Allan Miclin</h1>
+<span class="badge">FOUNDER - TEAM ALLAN</span>
+<p><b>Tyre Shop | Umoja Ni Nguvu</b><br>Together We Rise - Many Shops, One App</p>
+<p>I help tyre shop owners run their shops with a phone - sales, stock, workers, profit. No paper, no stress.</p>
+<button onclick="goWhatsApp()">Chat Me on WhatsApp</button>
+<button class="blue" onclick="goTyreApp()">Open TA Tyre Shop App</button>
+</div>
+<script>
+function goWhatsApp(){
+let msg="Hi Allan, I saw your page, I want to join Team Allan";
+window.open("https://wa.me/254790027580?text="+encodeURIComponent(msg),"_blank");
+}
+function goTyreApp(){
+window.open("https://allanmiclin-hub.github.io/TA-TYRE--APP/","_blank");
+}
+</script>
+</body>
+</html>
