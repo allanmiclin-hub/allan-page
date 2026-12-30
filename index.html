@@ -12,6 +12,7 @@ p{color:#666;line-height:1.5}
 .badge{background:#1565c0;color:#fff;padding:5px 15px;border-radius:20px;font-size:13px;font-weight:bold}
 button{background:#25D366;color:#fff;border:none;padding:15px;width:100%;border-radius:30px;font-size:18px;font-weight:bold;margin-top:10px}
 button.blue{background:#1565c0}
+button.dark{background:#111}
 </style>
 </head>
 <body>
@@ -23,6 +24,7 @@ button.blue{background:#1565c0}
 <p>I help tyre shop owners run their shops with a phone - sales, stock, workers, profit. No paper, no stress.</p>
 <button onclick="goWhatsApp()">Chat Me on WhatsApp</button>
 <button class="blue" onclick="goTyreApp()">Open TA Tyre Shop App</button>
+<button class="dark" onclick="goPortfolio()">📁 View My Portfolio</button>
 </div>
 <script>
 function goWhatsApp(){
@@ -31,6 +33,9 @@ window.open("https://wa.me/254790027580?text="+encodeURIComponent(msg),"_blank")
 }
 function goTyreApp(){
 window.open("https://ta-tyre-app.vercel.app/","_blank");
+}
+function goPortfolio(){
+window.open("https://portfolio-html.vercel.app/","_blank");
 }
 </script>
 </body>
