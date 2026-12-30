@@ -1,42 +1,104 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
+<meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Alain Miclin - Team Allan</title>
+<title>Alain Miclin - Portfolio</title>
 <style>
-body{font-family:Arial;text-align:center;padding:20px;background:#f4f6f8;margin:0}
-.card{background:#fff;max-width:400px;margin:0 auto;padding:25px;border-radius:15px;box-shadow:0 4px 15px rgba(0,0,0,0.1)}
-img{width:180px;height:180px;border-radius:50%;border:4px solid #1565c0;object-fit:cover}
-h1{color:#111;margin:10px 0 5px}
-p{color:#666;line-height:1.5}
-.badge{background:#1565c0;color:#fff;padding:5px 15px;border-radius:20px;font-size:13px;font-weight:bold}
-button{background:#25D366;color:#fff;border:none;padding:15px;width:100%;border-radius:30px;font-size:18px;font-weight:bold;margin-top:10px}
-button.blue{background:#1565c0}
-button.dark{background:#111}
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+body{background:#0f172a;color:#fff;line-height:1.6}
+a{text-decoration:none;color:inherit}
+.container{max-width:900px;margin:0 auto;padding:20px}
+header{display:flex;justify-content:space-between;align-items:center;padding:20px 0}
+.logo{font-size:22px;font-weight:bold}
+.logo span{color:#25D366}
+nav a{margin-left:18px;font-size:14px;opacity:.9}
+.hero{display:flex;gap:25px;align-items:center;background:#1e293b;border-radius:20px;padding:30px;margin:25px 0;flex-wrap:wrap}
+.hero img{width:180px;height:180px;border-radius:50%;object-fit:cover;border:5px solid #25D366}
+.hero h1{font-size:38px;line-height:1.1}
+.hero h1 span{color:#25D366}
+.hero p{color:#cbd5e1;margin:12px 0}
+.btn{display:inline-block;background:#25D366;color:#fff;padding:12px 22px;border-radius:30px;font-weight:bold;margin-right:10px;margin-top:8px}
+.btn.blue{background:#1565c0}
+.btn.dark{background:#111;border:1px solid #333}
+h2{font-size:26px;margin:30px 0 15px}
+h2 span{color:#25D366}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.card{background:#1e293b;border-radius:18px;padding:22px}
+.card h3{font-size:20px;margin-bottom:8px}
+.card p{color:#cbd5e1;font-size:14px}
+.tag{display:inline-block;background:#0f172a;border:1px solid #334155;padding:4px 10px;border-radius:20px;font-size:12px;margin:4px 4px 0 0}
+.skills{display:flex;flex-wrap:wrap;gap:10px}
+.skill{background:#1e293b;padding:10px 16px;border-radius:30px;font-size:14px}
+.contact{background:#1e293b;border-radius:20px;padding:30px;text-align:center;margin-top:30px}
+.contact p{color:#cbd5e1;margin:10px 0}
+footer{text-align:center;color:#64748b;font-size:13px;padding:25px 0}
+@media(max-width:650px){.grid{grid-template-columns:1fr}.hero h1{font-size:30px}header{flex-direction:column;gap:10px}}
 </style>
 </head>
 <body>
-<div class="card">
-<img src="me.jpg">
-<h1>Alain Miclin</h1>
-<span class="badge">FOUNDER - TEAM ALAIN</span>
-<p><b>Tyre Shop App| Cooperative/Group App</b><br>Together We Rise - Many Shops, One App</p>
-<p>I help tyre shop owners run their shops with a phone - sales, stock, workers, profit. No paper, no stress.</p>
-<button onclick="goWhatsApp()">Chat Me on WhatsApp</button>
-<button class="blue" onclick="goTyreApp()">Open TA Tyre Shop App</button>
-<button class="dark" onclick="goPortfolio()">📁 View My Portfolio</button>
+<div class="container">
+<header>
+<div class="logo">ALAIN<span>.</span></div>
+<nav><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav>
+</header>
+
+<div class="hero">
+<img src="me.jpg" onerror="this.src='https://allan-page.vercel.app/me.jpg'">
+<div style="flex:1;min-width:260px">
+<p style="color:#25D366;font-weight:bold">👋 HELLO, I AM</p>
+<h1>Alain <span>Miclin</span><br>Founder - Team Allan</h1>
+<p>I help tyre shop owners run their shops with a phone - sales, stock, workers, profit. No paper, no stress. Together We Rise - Many Shops, One App.</p>
+<a class="btn" href="https://wa.me/254790027580?text=Hi%20Alain%2C%20I%20saw%20your%20portfolio" target="_blank">Chat on WhatsApp</a>
+<a class="btn blue" href="https://allan-page.vercel.app/" target="_blank">My Main Page</a>
 </div>
-<script>
-function goWhatsApp(){
-let msg="Hi Alain, I saw your page, I want to join Team Allan";
-window.open("https://wa.me/254790027580?text="+encodeURIComponent(msg),"_blank");
-}
-function goTyreApp(){
-window.open("https://ta-tyre-app.vercel.app/","_blank");
-}
-function goPortfolio(){
-window.open("https://portfolio-html.vercel.app/","_blank");
-}
-</script>
+</div>
+
+<h2 id="projects">My <span>Projects</span></h2>
+<div class="grid">
+<div class="card">
+<h3>🛞 TA Tyre Shop App</h3>
+<p>The app for tyre shops. Record sales, manage stock, track workers, see daily profit - all from your phone. Built for real shop owners in Kenya.</p>
+<div><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">Vercel</span></div>
+<br><a class="btn blue" href="https://ta-tyre-app.vercel.app/" target="_blank">Open Live App →</a>
+</div>
+
+<div class="card">
+<h3>🤝 Team Allan - Cooperative / Group App</h3>
+<p>Together We Rise - Many Shops, One App. A platform for shops and groups to work together, grow together, and support each other.</p>
+<div><span class="tag">Cooperative</span><span class="tag">Group App</span><span class="tag">Community</span></div>
+<br><a class="btn" href="https://allan-page.vercel.app/" target="_blank">Open Team Allan →</a>
+</div>
+
+<div class="card">
+<h3>🎓 Trainer - Practical + Theory</h3>
+<p>I train others not just to do, but to understand. HTML = Body, CSS = Beautify, JS = What Happens. Practical skills with real theory behind them.</p>
+<div><span class="tag">Training</span><span class="tag">Mentoring</span></div>
+<br><a class="btn dark" href="https://wa.me/254790027580?text=Hi%20Alain%2C%20I%20want%20training" target="_blank">Book Training →</a>
+</div>
+
+<div class="card">
+<h3>🌍 Burundi Company Website - Coming Soon</h3>
+<p>New project in progress for an international company. Professional website with services, projects, and future vision. English version first.</p>
+<div><span class="tag">Business Website</span><span class="tag">In Progress</span></div>
+<br><a class="btn dark" href="#contact">Ask About This →</a>
+</div>
+</div>
+
+<h2 id="skills">My <span>Skills</span></h2>
+<div class="skills">
+<span class="skill">HTML</span><span class="skill">CSS</span><span class="skill">JavaScript</span><span class="skill">GitHub</span><span class="skill">Vercel Deployment</span><span class="skill">Firebase Login</span><span class="skill">Web Design</span><span class="skill">Training</span><span class="skill">Business Apps</span>
+</div>
+
+<div class="contact" id="contact">
+<h2>Let's Work <span>Together</span></h2>
+<p>Do you own a tyre shop? Do you need a website or an app for your business? Do you want training?</p>
+<a class="btn" href="https://wa.me/254790027580?text=Hi%20Alain%2C%20I%20saw%20your%20portfolio%2C%20I%20want%20to%20work%20with%20you" target="_blank">WhatsApp Me</a>
+<a class="btn blue" href="https://allan-page.vercel.app/" target="_blank">Team Allan Page</a>
+<p style="margin-top:15px;font-size:14px">📍 Kenya | Working Worldwide<br>Team Allan - Together We Rise</p>
+</div>
+
+<footer>© 2026 Alain Miclin - Team Allan. Built with HTML, CSS & JavaScript.</footer>
+</div>
 </body>
 </html>
